@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="hydroclimate-banner.jpg" alt="Hydroclimate research landscape showing catchments, rainfall, river networks, agricultural land, a coastline and geospatial data layers" width="100%">
+  <img src="hydroclimate-banner.jpg" alt="Illustration of rain falling over mountains, with a river winding through farmland to the coast" width="100%">
 </p>
 
 <h1 align="center">Rohith Roshan Murali</h1>
 
 <p align="center">
-  <strong>Environmental engineer building data-driven models for hydroclimate and climate risk</strong>
+  <strong>Environmental engineer studying how climate affects water and communities</strong>
   <br>
-  Hydroclimate · Climate Risk · GeoAI · Environmental Machine Learning
+  Climate &amp; Water · Climate Risk · AI for Maps and Satellite Images
 </p>
 
 <p align="center">
@@ -22,54 +22,40 @@
 
 ## Research at a glance
 
-I study how environmental signals vary across space and time, how models generalize across regions, and how observations can be translated into defensible evidence about risk.
+I use weather records, water measurements, maps and satellite images to study drought, extreme heat and heavy rain. I’m interested in whether a model trained in one region can make useful predictions in another and how much confidence we should place in those predictions.
 
 <p align="center">
-  <strong>Observations</strong> → <strong>Regimes & extremes</strong> → <strong>Hazard & exposure</strong> → <strong>Impact & risk</strong>
+  <strong>Collect data</strong> → <strong>Find patterns</strong> → <strong>Map hazards</strong> → <strong>See who may be affected</strong>
 </p>
 
-- **Hydroclimate:** multivariate regime discovery, drought, heat and rainfall extremes
-- **GeoAI:** Earth observation, geospatial feature engineering and spatial validation
-- **Environmental ML:** interpretable models, uncertainty, transferability and leakage-safe evaluation
-- **Research direction:** physically meaningful representations and physically informed ML for Earth systems
+For my PhD, I’d like to explore physically informed machine learning. That means using what we know about how water moves and how the climate behaves to guide what a model learns from data.
 
 ## 🔬 Ongoing research
 
 ### 🌊 HydroShift-US
 
-**Hydroclimatic regime discovery and drought prediction** · *Ongoing*
+**Can recurring patterns in weather and water help predict drought?**
 
-Developing a multivariate framework to test whether recurring hydroclimatic states provide predictive structure beyond any single climate variable.
+- **So far** — I’ve combined data on rainfall, groundwater, river flow and soil temperature, and set up ways to group periods with similar conditions.
+- **In progress** — I’m studying what those groups represent and testing whether they help predict drought better than using any one measurement alone.
 
-- Integrates precipitation, groundwater, discharge, soil temperature and related subsurface variables
-- Implemented: data ingestion, standardization, PCA, K-Means, silhouette/WCSS evaluation and hierarchical clustering
-- In progress: regime characterization, drought-response modelling, held-out evaluation and interpretation
+### 🌡️ Mapping extreme heat and heavy rain
 
-> **Current stage:** Regime characterization and predictive evaluation. Results will be reported after the evaluation is complete.
-
-### 🌡️ Climate extremes, hazard mapping and impact modelling
-
-**From long-term observations to spatially explicit climate risk** · *Ongoing*
-
-Building a spatial workflow that connects long-term climate observations to hazard and, ultimately, climate-risk assessment.
-
-- Implemented: trend diagnostics, time-series checks and GIS integration of climate data with administrative boundaries
-- In progress: event thresholds, extreme-event characterization, hazard–exposure integration and uncertainty-aware impact models
-
-> **Current stage:** Event definition and hazard–exposure integration. No final model results are claimed.
+- **So far** — I’ve checked long-term climate records for trends and matched the data to regional boundaries so I can map it.
+- **In progress** — I’m defining what counts as an extreme event and working out how to use those maps to see who or what could be affected.
 
 ## ✅ Selected completed work
 
-| Project | What I did | Research emphasis |
-|:---|:---|:---|
-| 🧬 [**Wastewater AMR Prediction**](https://github.com/RohithRoshanMurali/Wastewater-AMR-Prediction) | Predicted rare antimicrobial-resistance gene richness across 447 wastewater samples using leakage-safe, leave-one-city-out evaluation. The selected HGB model achieved **R² = 0.564 ± 0.077** and **Spearman ρ = 0.757 ± 0.115**. | Spatial generalization, environmental heterogeneity, SHAP interpretation |
-| 🌡️ [**Tamil Nadu Climate Trends**](https://github.com/RohithRoshanMurali/Tamil-Nadu-Climate-Trends) | Analysed district-level air temperature from 2000–2023 using NASA POWER data, Mann–Kendall tests, seasonal comparisons and geospatial mapping. | Climate trends, spatial heterogeneity, careful interpretation |
-| 🛰️ [**Agricultural Land Classification**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/DL/Low-Resolution-Agri-Classification) | Compared a CNN with a CNN–Transformer hybrid on 6,000 satellite images; the near-identical validation results favoured the simpler model for this task. | Earth observation, representation learning, model parsimony |
-| 🌧️ [**Next-Day Rainfall Prediction**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/ML/Rainfall_Prediction_Classifier) | Built a reproducible weather-classification pipeline. Held-out accuracy was **0.84**, while rain-event recall was **0.51**, highlighting the limits of accuracy under class imbalance. | Reproducibility, class-specific evaluation, honest reporting |
+| Project | What I did |
+|:---|:---|
+| 🧬 [**Drug Resistance in Wastewater**](https://github.com/RohithRoshanMurali/Wastewater-AMR-Prediction) | Used 447 wastewater samples to predict how many different rare drug-resistance genes each sample contained. I tested the model on one city at a time, using only the other cities’ samples for training. |
+| 🌡️ [**Tamil Nadu Climate Trends**](https://github.com/RohithRoshanMurali/Tamil-Nadu-Climate-Trends) | Used NASA air temperature data from 2000–2023 to map how temperatures changed across districts and seasons. |
+| 🛰️ [**Finding Farmland in Satellite Images**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/DL/Low-Resolution-Agri-Classification) | Compared two models on a set of 6,000 satellite images. The simpler model was almost as accurate at telling farmland from other land. |
+| 🌧️ [**Next-Day Rainfall Prediction**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/ML/Rainfall_Prediction_Classifier) | Built a model to predict whether it would rain the next day. On the test data, it was **84% accurate overall** and caught **51% of rainy days**. |
 
-## 🧪 Research foundation
+## 🧪 Research background
 
-My earlier experimental work at IIT Hyderabad covered ecotoxicology, phytoremediation, water and wastewater contaminants, environmental microbiology, and microplastic/BPA monitoring in the Musi River. That training continues to shape how I approach environmental mechanisms, measurement uncertainty and model interpretation.
+At IIT Hyderabad, I studied how pollutants affect living organisms, how plants can help remove contaminants, and how to monitor microplastics and a chemical called BPA in the Musi River.
 
 ## 🧰 Methods and tools
 
@@ -80,12 +66,6 @@ My earlier experimental work at IIT Hyderabad covered ecotoxicology, phytoremedi
   <img src="https://img.shields.io/badge/PostGIS-336791?style=flat&logo=postgresql&logoColor=white" alt="PostGIS">
 </p>
 
-**Modelling:** scikit-learn, XGBoost, SHAP, statsmodels, PyTorch, TensorFlow  
-**Geospatial:** QGIS, GeoPandas, raster/vector workflows, PostgreSQL/PostGIS, Earth observation  
-**Environmental:** hydroclimatic analysis, climate time series, Mann–Kendall tests, QUAL2K/QUAL2Kw
-
----
-
-<p align="center">
-  <em>Building environmental models that respect physical meaning, uncertainty and regional differences.</em>
-</p>
+- **Building and testing models** — Python, scikit-learn, XGBoost, PyTorch
+- **Working with maps and satellite data** — QGIS, GeoPandas, PostgreSQL/PostGIS
+- **Studying climate and water** — trend analysis, water-quality modelling

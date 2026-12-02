@@ -13,6 +13,7 @@
 <p align="center">
   <a href="#hydroshift-us">Current research</a> ·
   <a href="#completed-projects">Projects</a> ·
+  <a href="#skills-and-research-interests">Skills</a> ·
   <a href="#about">About</a>
 </p>
 
@@ -35,8 +36,6 @@ I’m comparing **Daymet**, a weather-station-based dataset, with **PARDIG-LR**,
 
 I’ll try each precipitation source with XGBoost and a regional PyTorch LSTM. For a fair comparison, each pair uses the same watersheds, dates, other inputs and training and testing splits. The models use weather data through one day to predict the next day’s flow. I’ll compare their forecasts with CAMELS-US river measurements. The candidate study period is 1999–2014.
 
-I’m also developing an AI research assistant to help check data quality, track experiments and interpret model behavior. Python handles the scientific calculations.
-
 </details>
 
 **Also in progress** · Mapping where extreme heat and heavy rain could affect communities.
@@ -57,9 +56,15 @@ I’m also developing an AI research assistant to help check data quality, track
 
 </details>
 
+## Skills and research interests
+
+- **What I use** — Python, scikit-learn, XGBoost and PyTorch for building and testing models. QGIS, GeoPandas and PostGIS for working with maps and geographic data.
+- **What I’m developing now** — A way to test whether river-flow forecasts work in new watersheds, plus an AI research assistant to help check data quality, track experiments and interpret model behavior. Python handles the scientific calculations.
+- **What I’d like to explore in a PhD** — Using machine learning with maps and satellite data (GeoAI) to understand climate risk. I’m also interested in physically informed machine learning, where what we know about how water moves guides the model.
+
 ## About
 
-My research started in environmental engineering labs at IIT Hyderabad, where I studied water pollution and how plants can help remove contaminants. For my PhD, I want to use what we know about how water moves to build better machine learning models for climate and water risk.
+My research started in environmental engineering labs at IIT Hyderabad, where I studied water pollution and how plants can help remove contaminants.
 
 <p align="center">
   <a href="mailto:rohithroshanmurali@gmail.com">Email</a> ·

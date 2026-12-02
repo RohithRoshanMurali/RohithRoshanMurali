@@ -36,6 +36,12 @@ For my PhD, I’d like to explore physically informed machine learning. That mea
 
 **Can AI estimates of precipitation from satellites improve next-day river-flow forecasts?**
 
+<p align="center">
+  <img src="hydroshift-us-precipitation.jpg" alt="Two views of the same river valley. Daymet is shown with ground weather stations, and PARDIG-LR is shown with a satellite observing the valley." width="720">
+  <br>
+  <em>Concept illustration of the two precipitation sources HydroShift-US will test for next-day river-flow forecasting.</em>
+</p>
+
 In this independent project, I’ll focus on periods when rivers run high and test the forecasts on dates and U.S. watersheds held out from training.
 
 | Precipitation source | How it fits into the study |

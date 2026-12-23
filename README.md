@@ -1,106 +1,142 @@
 <p align="center">
-  <img src="hydroclimate-banner.jpg" alt="Rain over a mountain watershed and a river flowing through farmland to the coast" width="100%">
+  <img src="hydroclimate-banner.jpg" alt="Rain falling over mountains and a river flowing through farmland to the coast" width="100%">
 </p>
 
 <h1 align="center">Rohith Roshan Murali</h1>
 
 <p align="center">
-  <strong>Environmental engineer studying rivers, floods and machine learning</strong><br>
-  M.Tech, IIT Hyderabad · B.Tech, NIT Tiruchirappalli · Seeking PhD opportunities
+  <strong>Environmental Engineer interested in AI, Earth Observation and Climate</strong>
+  <br>
+  IIT Hyderabad · NIT Tiruchirappalli · Seeking PhD opportunities
 </p>
 
 <p align="center">
-  <a href="#current-research">FloodShift</a> ·
-  <a href="#completed-research">HydroShift-US</a> ·
-  <a href="#how-my-methods-changed">Research methods</a> ·
-  <a href="#other-projects">Other projects</a> ·
-  <a href="mailto:rohithroshanmurali@gmail.com">Email</a>
+  <a href="mailto:rohithroshanmurali@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/rohithroshan98">LinkedIn</a> ·
+  <a href="https://medium.com/@rohithroshanmurali">Medium</a>
 </p>
 
-**How well does an environmental model work in a place it has never seen?**
+---
 
-In a wastewater study across four Indian cities, my model’s average error in Delhi was nearly three times its error in Chennai. That difference changed how I test models. I now look at which places and events account for the largest errors.
+## A little about me
 
-## Current research
+My interest in environmental research started at IIT Hyderabad, where I studied water pollution and how plants help remove contaminants.
+
+Over time, I became curious about how we could use AI and satellite observations to understand rivers, weather and the environment.
+
+While working on a project across four Indian cities, I noticed something interesting. My model's prediction error in Delhi was nearly three times higher than in Chennai.
+
+I had used the same approach in both cities.
+
+**Why does a model work well in one place and struggle in another?**
+
+Much of my recent work revolves around this question.
+
+## What I'm working on
 
 ### [FloodShift](https://github.com/RohithRoshanMurali/FloodShift)
 
-**Does adding elevation and slope to satellite radar images improve maps of temporary floodwater?**
+**Does knowing the shape of the land help us map floods more accurately?**
 
-I’m designing a study using Sentinel-1 radar images taken before and during floods. I plan to compare models using radar alone with models that also use terrain data. I’ll hold entire flood events out of training and give each event equal weight so large floods don’t dominate the results.
+Satellite images help us identify flooded areas. But water also moves according to the elevation and slope of the land.
 
-I’ll also check how reliable the predicted probabilities are. For example, when a model assigns an 80% chance of flooding, how often does the reference map show floodwater?
+I'm exploring whether giving an AI model this additional information helps it identify flooded areas during events it has never seen before.
 
-[View the study plan](https://github.com/RohithRoshanMurali/FloodShift#planned-comparison) · Workspace ready. Data selection and experiments are pending.
+I'm also interested in how much we should trust its predictions.
 
-## Completed research
+[Follow the project](https://github.com/RohithRoshanMurali/FloodShift)
+
+## My recent research
 
 ### [HydroShift-US](https://github.com/RohithRoshanMurali/hydroshift_us)
 
-**Did AI-reconstructed rainfall improve next-day streamflow estimates in unseen watersheds?**
-
-I compared Daymet, which estimates rainfall from weather stations, with PARDIG-LR, which uses AI to reconstruct rainfall from satellite and atmospheric data. I developed the models on 27 US catchments and tested them on 24 others using historical records from 1999 to 2014.
-
-**Daymet produced lower average error across all days** for Ridge regression, XGBoost and LSTM. The Daymet LSTM had the lowest mean absolute error at **0.989 mm/day**, measured as runoff depth across the catchment.
-
-[![Mean absolute streamflow error for each model and rainfall source across the 24 test catchments. Daymet had lower error in all three comparisons.](https://raw.githubusercontent.com/RohithRoshanMurali/hydroshift_us/main/docs/assets/hydroshift-all-day-mae.png)](https://github.com/RohithRoshanMurali/hydroshift_us)
-
-**On high-flow days, the evidence was less clear.** I scored 6,709 high-flow days separately out of 135,388 catchment-days. The uncertainty intervals for XGBoost and LSTM included zero, so I couldn’t establish which rainfall source performed better when rivers ran high.
-
-<details>
-<summary>How I compared the rainfall sources and checked uncertainty</summary>
-
-I changed only the rainfall source within each model pair. Both versions used the same dates, catchments, 90 days of weather history, mean elevation and slope. I excluded past streamflow from the inputs and saved all predictions before opening the test discharge records.
-
-![Workflow showing matched rainfall inputs and independent testing on 24 catchments](https://raw.githubusercontent.com/RohithRoshanMurali/hydroshift_us/main/docs/assets/hydroshift-workflow.png)
-
-I defined high flow as observed discharge above each catchment’s 95th percentile. The chart shows how much the prediction error changed when I replaced Daymet with PARDIG-LR. Positive differences favour Daymet.
-
-![Paired error differences for XGBoost and LSTM. Both all-day intervals are above zero. Both high-flow intervals cross zero.](https://raw.githubusercontent.com/RohithRoshanMurali/hydroshift_us/main/docs/assets/hydroshift-source-differences.png)
-
-I treated this as a retrospective study. I could align the records by date, but I couldn’t verify whether every input would have been available when a real-time forecast was issued.
-
-</details>
-
-[Explore the methods, code and results](https://github.com/RohithRoshanMurali/hydroshift_us)
-
-## How my methods changed
-
-My rainfall classifier achieved 84% accuracy but detected only 51% of rainy days. That experience led me to score high-flow days separately in HydroShift-US. In FloodShift, I’m taking the same idea further by measuring performance for each flood event.
-
-<details>
-<summary>View my research methods poster, 2022–2026</summary>
-
-[![Five lessons from my environmental research, covering missed events, geographic validation, observation times and software testing](research-methods.png)](research-methods.png)
-
-</details>
-
-## Other projects
-
-- [**Antimicrobial resistance in wastewater**](https://github.com/RohithRoshanMurali/Wastewater-AMR-Prediction) · Used 447 samples to predict the number of rare resistance genes. I trained on three cities and tested on the fourth, rotating through all four cities.
-- [**Tamil Nadu climate trends**](https://github.com/RohithRoshanMurali/Tamil-Nadu-Climate-Trends) · Mapped district temperatures and seasonal patterns from 2000 to 2023.
-- [**Farmland in satellite images**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/DL/Low-Resolution-Agri-Classification) · Compared a CNN and a hybrid Vision Transformer on 6,000 images. The simpler CNN achieved similar test accuracy.
-- [**Next-day rainfall prediction**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/ML/Rainfall_Prediction_Classifier) · Examined how often a weather classifier missed rainy days.
-
-<details>
-<summary>View the Tamil Nadu temperature maps</summary>
+**Does rainfall estimated using AI help us predict how much water will flow through a river?**
 
 <p align="center">
-  <a href="https://github.com/RohithRoshanMurali/Tamil-Nadu-Climate-Trends/blob/main/9.jpg"><img src="https://raw.githubusercontent.com/RohithRoshanMurali/Tamil-Nadu-Climate-Trends/main/9.jpg" alt="Side-by-side maps of average summer and winter air temperatures by district in Tamil Nadu, each with its own scale." width="680"></a>
+  <img src="hydroshift-us-precipitation.jpg" alt="Two approaches to estimating rainfall using weather stations and satellite observations" width="720">
+</p>
+
+I compared two ways of estimating rainfall. One relied on weather stations, while the other used AI, satellite observations and atmospheric data.
+
+Using 16 years of historical records, I trained models on 27 US watersheds and tested them on 24 others.
+
+**What did I find?**
+
+The conventional rainfall estimates gave more accurate river-flow predictions overall.
+
+But when rivers ran high, the results were less clear. I couldn't confidently say which rainfall source worked better.
+
+This made me more interested in understanding when and where these models struggle, especially during extreme events.
+
+<details>
+<summary>See how the models performed</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RohithRoshanMurali/hydroshift_us/main/docs/assets/hydroshift-all-day-mae.png" alt="Comparison of river flow prediction errors using different rainfall sources and models" width="720">
+</p>
+
+I tested Ridge regression, XGBoost and LSTM models using Daymet and PARDIG-LR rainfall estimates.
+
+The comparison covered 135,388 daily observations across 24 watersheds, including 6,709 high-flow days.
+
+This was a retrospective study using historical data. Real-time forecasting remains untested.
+
+</details>
+
+[Explore the research and findings](https://github.com/RohithRoshanMurali/hydroshift_us)
+
+## How my approach has changed
+
+One of my earlier rainfall models achieved 84% accuracy.
+
+It sounded promising until I realised it had missed almost half the rainy days.
+
+Since then, I have paid more attention to what an average score might hide.
+
+In my wastewater study, I looked at individual cities. In HydroShift-US, I looked at individual watersheds and days when rivers ran high. In FloodShift, I plan to look at individual flood events.
+
+Each project has changed how I approach the next one.
+
+<details>
+<summary>See how my research methods evolved</summary>
+
+<p align="center">
+  <img src="research-methods.png" alt="How I refined my research methods by learning from earlier projects" width="720">
 </p>
 
 </details>
 
-## About me
+## Other things I've worked on
 
-At IIT Hyderabad, I studied water pollution and how plants remove contaminants. My current work combines environmental engineering, satellite observations and machine learning.
+- [**Drug resistance in wastewater**](https://github.com/RohithRoshanMurali/Wastewater-AMR-Prediction) · Studied 447 wastewater samples across four Indian cities to understand how prediction accuracy varies between cities.
 
-For my PhD, I want to study how knowledge of water movement and storage helps models make more reliable predictions in regions with limited observations.
+- [**Climate trends in Tamil Nadu**](https://github.com/RohithRoshanMurali/Tamil-Nadu-Climate-Trends) · Mapped how temperatures varied across districts and seasons between 2000 and 2023.
 
-**Modelling and analysis** · Python, R, SQL, scikit-learn, XGBoost, PyTorch and SHAP  
-**Geospatial tools** · QGIS, GeoPandas and PostGIS
+- [**Finding farmland in satellite images**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/DL/Low-Resolution-Agri-Classification) · Compared two AI models using 6,000 images. The simpler model performed almost as well.
+
+- [**Predicting rainfall**](https://github.com/RohithRoshanMurali/AI-Research-Portfolio/tree/main/ML/Rainfall_Prediction_Classifier) · Explored how well weather observations help predict rain the following day.
+
+## What I'd like to explore next
+
+I'm interested in combining what we know about the physical environment with what AI learns from data.
+
+How would a river respond if rainfall patterns changed? What would happen if farmland became urban land? How reliably could we answer these questions in places where measurements are scarce?
+
+These are some of the questions I'd like to explore during my PhD.
+
+## Tools I work with
+
+**Programming** · Python, R, SQL
+
+**Machine learning** · Scikit-learn, XGBoost, PyTorch
+
+**Maps and satellite data** · QGIS, GeoPandas, PostGIS
+
+---
 
 <p align="center">
+  <strong>Interested in research collaborations and PhD opportunities.</strong>
+  <br><br>
   <a href="mailto:rohithroshanmurali@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/rohithroshan98">LinkedIn</a> ·
   <a href="https://medium.com/@rohithroshanmurali">Medium</a>

@@ -20,17 +20,15 @@
 
 ## A little about me
 
-My interest in environmental research started at IIT Hyderabad, where I studied water pollution and how plants help remove contaminants.
+I've always been curious about how different environmental processes influence one another. How does a change in rainfall affect a river? How does land use influence flooding? And why do similar environmental changes lead to different outcomes across regions?
 
-Over time, I became curious about how we could use AI and satellite observations to understand rivers, weather and the environment.
+My background in civil and environmental engineering helped me understand some of these processes. What drew me towards AI was the possibility of exploring these relationships at much larger scales using satellite observations and historical environmental data.
 
-While working on a project across four Indian cities, I noticed something interesting. My model's prediction error in Delhi was nearly three times higher than in Chennai.
+Over time, I became increasingly interested in looking beyond prediction. What fascinates me most is the possibility of asking **what if?**
 
-I had used the same approach in both cities.
+What if a region had received less rainfall? What if a forest had been replaced by a city? How differently would the environment have responded?
 
-**Why does a model work well in one place and struggle in another?**
-
-Much of my recent work revolves around this question.
+I'd like to spend my research career exploring these questions and developing AI models that help us understand the potential consequences of our environmental decisions before we make them.
 
 ## What I'm working on
 

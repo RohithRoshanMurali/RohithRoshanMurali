@@ -14,7 +14,7 @@
   <a href="mailto:rohithroshanmurali@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/rohithroshan98">LinkedIn</a> ·
   <a href="https://medium.com/@rohithroshanmurali">Medium</a> ·
-  <a href="https://rohithroshanmurali.github.io)">WebPage</a>
+  <a href="https://rohithroshanmurali.github.io">WebPage</a>
 </p>
 
 ---
@@ -139,5 +139,5 @@ These are some of the questions I'd like to explore during my PhD.
    <a href="mailto:rohithroshanmurali@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/rohithroshan98">LinkedIn</a> ·
   <a href="https://medium.com/@rohithroshanmurali">Medium</a> ·
-  <a href="https://rohithroshanmurali.github.io)">WebPage</a>
+  <a href="https://rohithroshanmurali.github.io">WebPage</a>
 </p>
